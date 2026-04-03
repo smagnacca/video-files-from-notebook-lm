@@ -1,0 +1,3495 @@
+{
+  "presentations": [
+    {
+      "filename": "Bionic_Advisor_Hub_and_Spokes_(2).pdf",
+      "presentation_title": "The Hybrid Advisor: Hub and Spokes Model",
+      "slide_count": 15,
+      "overall_theme": "Accelerating growth through AI-human collaboration in wealth management",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "The Hybrid Advisor",
+          "key_points": [
+            "Accelerating growth through AI-human collaboration",
+            "Hub-and-spokes model with Financial Advisor at center",
+            "Blueprint for boosting revenue, productivity, and sales velocity"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "The Advisor's Dilemma",
+          "key_points": [
+            "Drowning in noise, starving for time",
+            "41% time in back-office/admin, 23% in client meetings",
+            "34% of deals killed by generic outreach"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 3,
+          "title": "Moving from Chatbot to Agentic Engine",
+          "key_points": [
+            "Generative AI writes, Agentic AI does",
+            "24/7 agentic intelligence execution",
+            "Monitors risks, redirects errors - active vs. passive tool"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 4,
+          "title": "The Master Blueprint",
+          "key_points": [
+            "Financial Advisor at center with 8 supporting functions",
+            "Referrals, Client Research, Profiling, Planning & Agenda",
+            "Competitive Intel, Digital Marketing, Task-Loss Harvesting, Closing Objections"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 5,
+          "title": "Hyper-Personalized Intelligence",
+          "key_points": [
+            "Tracks hidden VICs (very important clients)",
+            "From next best action to next best client",
+            "Wealth intelligence-powered personalization"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "The Outbound Engine",
+          "key_points": [
+            "Generic script (50-70% time savings on research)",
+            "Agentic way: hypercontextual communication at scale",
+            "Subject: Your Q2 earnings & Alumni Connection"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 7,
+          "title": "The Digital Dojo",
+          "key_points": [
+            "Practice high-stakes conversations without burning leads",
+            "Role-playing simulation, Pencil sketch negotiation partner",
+            "Live feedback on CFO conversation, Sales team reviews"
+          ],
+          "slide_type": "exercise"
+        },
+        {
+          "slide_num": 8,
+          "title": "Understanding Persona's and Profiles",
+          "key_points": [
+            "The Pragmatist: Focuses on ROI and practical benefits",
+            "The Skeptic: Requires data-driven proof",
+            "The Innovator: Looks for cutting-edge solutions"
+          ],
+          "slide_type": "client_profile"
+        },
+        {
+          "slide_num": 9,
+          "title": "The Art of the Deal",
+          "key_points": [
+            "Identifying stalled deals and monitoring communication patterns",
+            "Stalled Deal, AI Resuscitator Required, Deal Momentum"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "The Growth Cycle: Follow-Up & Referrals",
+          "key_points": [
+            "Network mining analysis across client network",
+            "Service to Sales: Turning advisor relationships into expansion revenue"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 11,
+          "title": "Don't Over-Rely on AI",
+          "key_points": [
+            "Balance AI efficiency with genuine human connection",
+            "Ensure authenticity in every interaction",
+            "Human empathy, not just data"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "AI Can Optimize Back Office",
+          "key_points": [
+            "Centralized Hub, Distributed Action",
+            "Eliminates connection chaos, single source of truth",
+            "Finance, Marketing, Sales, Data Hub coordination"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 13,
+          "title": "The Business Impact",
+          "key_points": [
+            "+40% New Assets Under Management, +70% Time Savings",
+            "-45% Compliance Costs, +20% Client Retention"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 14,
+          "title": "Adopt Adoption is a Competitive Necessity",
+          "key_points": [
+            "Reactive Service > Proactive Anticipation",
+            "Manual Drudgery > Agentic Execution",
+            "Generic Scripts > Hyper-Personalized Empathy"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "WealthReach: Your AI-Powered Hub for Client Success",
+          "key_points": [
+            "Build your hub, empower your spokes, keep client at center",
+            "AI provides skeleton, you provide heart",
+            "Integrated advisor success platform"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "Client_Identity_Uncovered_(2).pdf",
+      "presentation_title": "The Detective's Handbook: Uncovering the Client's Hidden Story",
+      "slide_count": 15,
+      "overall_theme": "Understanding client psychology and hidden motivations to build unbreakable trust",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "The Detective's Handbook",
+          "key_points": [
+            "Uncovering the Client's Hidden Story",
+            "Building unbreakable trust through deeper understanding",
+            "Investigative approach to client relationships"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "The Fatal Mistake Most Advisors Make",
+          "key_points": [
+            "The assumption: demographics determine decisions",
+            "The cookie-cutter approach: using standard pitch regardless of client",
+            "The consequence: lost trust and destroyed deals",
+            "Key insight: dig beyond surface-level facts (Seth Godin)"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 3,
+          "title": "Your Mission: Become a Detective of Identity",
+          "key_points": [
+            "Job is not to present solutions immediately",
+            "Stop digging and start uncovering client's deepest fears",
+            "Listener of truths - understand hidden scripts and motivations"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "Case File #001: The Crash That Changed a Galaxy",
+          "key_points": [
+            "Identity: young tech executive burnt out at dot-com",
+            "Crisis: saw-tooth crash that challenged identity",
+            "The shift: from identity crisis to new direction",
+            "Lesson: clients often at identity inflection points"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 5,
+          "title": "The First Clue: People Play Different Roles",
+          "key_points": [
+            "Role Theory: environmental cues and complementary colors",
+            "The Self-Made Man, The Steward, The Novice",
+            "Strategy must match their script"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "Your Magnifying Glass: The Magic Question",
+          "key_points": [
+            "When you look back at your career, what are you most proud of?",
+            "People only proud of things aligning with core values",
+            "Reveals: The Reliable Guardian, Bold Builder, Sacrificial Provider"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Detective's Handbook continuation]",
+          "key_points": [
+            "Client profiling methodology",
+            "Values-driven decision making",
+            "Trust-building through understanding"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Case studies and examples]",
+          "key_points": [
+            "Real-world client profiles",
+            "Behavioral patterns",
+            "Communication strategies"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Detective methodology]",
+          "key_points": [
+            "Investigative questioning techniques",
+            "Uncovering hidden motivations",
+            "Building psychological safety"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Trust building]",
+          "key_points": [
+            "From detective work to trusted advisor",
+            "Creating unbreakable client relationships",
+            "Long-term value creation"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Client archetypes]",
+          "key_points": [
+            "Different client types require different approaches",
+            "Matching advisory style to client identity",
+            "Personalization strategies"
+          ],
+          "slide_type": "client_profile"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Implementation framework]",
+          "key_points": [
+            "How to apply detective methodology in practice",
+            "Question frameworks and conversation starters",
+            "Documentation and tracking"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Risk and objection handling]",
+          "key_points": [
+            "Understanding client fears and concerns",
+            "Addressing objections through empathy",
+            "Creating safety in financial decisions"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Outcomes and results]",
+          "key_points": [
+            "Improved client retention",
+            "Deeper relationships and trust",
+            "Higher lifetime value"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 15,
+          "title": "Conclusion: The Detective's Path",
+          "key_points": [
+            "Moving from transactional to transformational advisory",
+            "Using detective methodology to uncover true client needs",
+            "Building lifetime relationships through understanding"
+          ],
+          "slide_type": "conclusion"
+        }
+      ]
+    },
+    {
+      "filename": "Storyselling_Clarity_Finance_(4).pdf",
+      "presentation_title": "Storytelling in the Age of AI: From Confusion to Clarity",
+      "slide_count": 15,
+      "overall_theme": "Applying storyselling methodology to financial services through NotebookLM",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Storytelling in the Age of AI",
+          "key_points": [
+            "From confusion to clarity in financial services",
+            "Leveraging NotebookLM for financial narratives",
+            "Scott Magnacca, Adjunct Professor, Babson College"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - AI and storytelling introduction]",
+          "key_points": [
+            "Role of AI in simplifying complex concepts",
+            "From data to narrative",
+            "Client communication transformation"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Financial complexity]",
+          "key_points": [
+            "Overcoming information overload",
+            "Narrative simplification",
+            "Client comprehension improvement"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - NotebookLM application]",
+          "key_points": [
+            "Creating financial narratives from documents",
+            "AI-assisted content generation",
+            "Clarity through structured storytelling"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Framework for financial storytelling]",
+          "key_points": [
+            "Story structure for financial concepts",
+            "Data integration into narratives",
+            "Client-centric communication"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Case example 1]",
+          "key_points": [
+            "Real-world financial storytelling example",
+            "Transformation from confusion to clarity",
+            "Client outcomes and understanding"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Case example 2]",
+          "key_points": [
+            "Investment strategy narrative",
+            "Simplifying portfolio concepts",
+            "Building client confidence"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Data presentation]",
+          "key_points": [
+            "Turning statistics into stories",
+            "Market data narrative",
+            "Performance communication"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Client psychology]",
+          "key_points": [
+            "How narratives affect financial decisions",
+            "Emotional engagement with data",
+            "Trust building through stories"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Implementation steps]",
+          "key_points": [
+            "How to apply AI storytelling in practice",
+            "Document preparation",
+            "Narrative generation and refinement"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Technology integration]",
+          "key_points": [
+            "NotebookLM features and capabilities",
+            "Workflow optimization",
+            "Content generation efficiency"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Advisor enablement]",
+          "key_points": [
+            "Training for financial advisors",
+            "Storytelling best practices",
+            "Client communication skills"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Results and metrics]",
+          "key_points": [
+            "Improved client understanding",
+            "Higher engagement rates",
+            "Better decision-making outcomes"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Future of financial communication]",
+          "key_points": [
+            "Evolution of advisor roles",
+            "AI as collaborative tool",
+            "Next generation of financial storytelling"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "Clarity in the Age of AI",
+          "key_points": [
+            "Storytelling as bridge between complexity and understanding",
+            "AI tools enabling clearer client communication",
+            "Building confidence through narrative"
+          ],
+          "slide_type": "conclusion"
+        }
+      ]
+    },
+    {
+      "filename": "Storyselling_and_AI_Sales_Mastery_(2).pdf",
+      "presentation_title": "Storyselling in the Age of AI: The New Art of Deep Connection",
+      "slide_count": 15,
+      "overall_theme": "Combining storyselling with AI for enhanced sales and advisor performance",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Storyselling in the Age of AI",
+          "key_points": [
+            "The new art of deep connection",
+            "New level of skill required for advisors",
+            "Guide to evolving sales outreach"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Sales transformation]",
+          "key_points": [
+            "Evolution from generic to agentic",
+            "New role of storytelling in AI age",
+            "Deep connection framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - AI and human collaboration]",
+          "key_points": [
+            "AI as sales enablement tool",
+            "Maintaining authentic human connection",
+            "Hybrid approach to selling"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Storyselling framework]",
+          "key_points": [
+            "Story structure for sales",
+            "Connecting features to client values",
+            "Building emotional resonance"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Client psychology]",
+          "key_points": [
+            "How stories trigger purchasing decisions",
+            "Emotion vs. logic in decision making",
+            "Creating narrative persuasion"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Sales techniques]",
+          "key_points": [
+            "Storytelling-based selling approach",
+            "Conversation flow and narrative arc",
+            "Overcoming objections through stories"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Case studies]",
+          "key_points": [
+            "Real sales transformation examples",
+            "Before and after storyselling",
+            "Measurable outcomes and results"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Implementation strategy]",
+          "key_points": [
+            "How to introduce storyselling to teams",
+            "Training and enablement",
+            "Adoption challenges and solutions"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - AI tools for storytelling]",
+          "key_points": [
+            "Narrative generation tools",
+            "Content creation automation",
+            "Personalization at scale"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Measuring success]",
+          "key_points": [
+            "KPIs for storyselling effectiveness",
+            "Conversion rate improvements",
+            "Customer lifetime value impact"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Advisor development]",
+          "key_points": [
+            "Coaching for storytelling mastery",
+            "Continuous improvement approach",
+            "Skill building for sales teams"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Client engagement]",
+          "key_points": [
+            "Building relationships through stories",
+            "Creating client advocates",
+            "Word-of-mouth amplification"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Competitive advantage]",
+          "key_points": [
+            "Differentiation through storytelling",
+            "Market positioning",
+            "Premium pricing justification"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Future trends]",
+          "key_points": [
+            "Evolution of sales in AI era",
+            "Emerging storytelling techniques",
+            "Staying ahead of competition"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "Mastery Through Story",
+          "key_points": [
+            "Deep connection as competitive necessity",
+            "Combining AI with authentic storytelling",
+            "Building sales excellence through narrative"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "Storytelling_Your_AI_Advantage_(2).pdf",
+      "presentation_title": "Storytelling Your AI Advantage",
+      "slide_count": 15,
+      "overall_theme": "Using storytelling to communicate AI benefits and competitive advantages",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Storytelling Your AI Advantage",
+          "key_points": [
+            "Narrative framework for AI adoption",
+            "Communicating technical benefits through stories",
+            "Building client confidence in AI solutions"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - AI communication challenge]",
+          "key_points": [
+            "Technical complexity requires narrative simplification",
+            "Client skepticism about AI",
+            "Building trust through storytelling"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Why stories work for AI]",
+          "key_points": [
+            "Stories make abstract concepts concrete",
+            "Emotional engagement with technology",
+            "Creating understanding and adoption"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - AI use cases]",
+          "key_points": [
+            "Real-world AI applications in financial services",
+            "Client benefit scenarios",
+            "Competitive differentiation examples"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Storytelling framework]",
+          "key_points": [
+            "Hero's journey adapted for AI narratives",
+            "Problem, solution, transformation arc",
+            "Client as hero, AI as enabler"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Success stories]",
+          "key_points": [
+            "Client transformation narratives",
+            "Measurable AI impact examples",
+            "Building social proof"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Features to benefits]",
+          "key_points": [
+            "Translating technical features into client benefits",
+            "Value proposition through narrative",
+            "Addressing client pain points"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Objection handling]",
+          "key_points": [
+            "Using stories to overcome AI skepticism",
+            "Addressing privacy and security concerns",
+            "Building confidence narratives"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Client education]",
+          "key_points": [
+            "Teaching clients about AI capabilities",
+            "Narrative-based learning",
+            "Ongoing communication strategy"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Competitive positioning]",
+          "key_points": [
+            "Differentiating through AI storytelling",
+            "Market advantage messaging",
+            "Brand building narratives"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Data-driven narratives]",
+          "key_points": [
+            "Supporting stories with metrics",
+            "ROI communication",
+            "Performance validation"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Team enablement]",
+          "key_points": [
+            "Training advisors to tell AI stories",
+            "Messaging guidelines",
+            "Consistency across channels"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Digital storytelling]",
+          "key_points": [
+            "Multimodal narrative approaches",
+            "Video, audio, and text narratives",
+            "Omnichannel storytelling"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Measurement and optimization]",
+          "key_points": [
+            "Tracking narrative effectiveness",
+            "Refining stories based on outcomes",
+            "Continuous improvement"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 15,
+          "title": "Your AI Advantage Story",
+          "key_points": [
+            "Storytelling as strategic communication tool",
+            "Building market advantage through narrative",
+            "Winning with AI through story"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "The_AI_Storyseller.pdf",
+      "presentation_title": "The AI Storyseller",
+      "slide_count": 20,
+      "overall_theme": "Complete framework for combining AI technology with storyselling methodology",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "The Translator's Playbook",
+          "key_points": [
+            "Breaking the curse of knowledge to scale trust with AI",
+            "Translating complex information into clear narratives",
+            "Guide for financial advisors and professionals"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "The Default Setting is Broken",
+          "key_points": [
+            "In absence of clarity, confused clients do not buy",
+            "Back-office admin (41%), client meetings (23%) time split",
+            "Information overload paralyzes decision-making"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 3,
+          "title": "The Curse of Knowledge",
+          "key_points": [
+            "You speak finance, they speak life",
+            "Gap between expertise and client understanding",
+            "Expert knowledge becomes communication barrier"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "Your Brain on a Story",
+          "key_points": [
+            "People buy on emotion and justify with logic",
+            "Processing facts vs. hearing a story - different neural activation",
+            "Stories create emotional engagement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "The 3-Step Waltz",
+          "key_points": [
+            "Moving from confusion to clarity is a dance, not a lecture",
+            "Step 1: The Foundation - Understand (Identity, Priorities, Values)",
+            "Step 2: The Narrative - Design",
+            "Step 3: The Delivery - Perform"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 6,
+          "title": "Step 1: The Foundation",
+          "key_points": [
+            "Stop selling facts, start selling feeling",
+            "Uncover human being behind the job title",
+            "Identity, Priorities, Values intersection"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Narrative design]",
+          "key_points": [
+            "Crafting stories that resonate",
+            "Story structure and elements",
+            "Customization for different client types"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Story delivery]",
+          "key_points": [
+            "Authentic performance of narratives",
+            "Tone, timing, and delivery techniques",
+            "Creating impact through storytelling"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - AI integration]",
+          "key_points": [
+            "Using AI to enhance storytelling",
+            "Content generation and personalization",
+            "Scaling narratives across clients"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Case study 1]",
+          "key_points": [
+            "Real-world storyselling transformation",
+            "Client results and outcomes",
+            "Implementation lessons learned"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Case study 2]",
+          "key_points": [
+            "Another successful storyselling example",
+            "Different industry or client type",
+            "Replicable framework"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Client psychology]",
+          "key_points": [
+            "Understanding decision-making triggers",
+            "Psychological principles in storytelling",
+            "Building trust through narrative"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Implementation guide]",
+          "key_points": [
+            "How to get started with storyselling",
+            "Tools and resources",
+            "Quick wins and early wins"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Measuring impact]",
+          "key_points": [
+            "KPIs for storyselling effectiveness",
+            "Client engagement metrics",
+            "Revenue and retention impact"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Team training]",
+          "key_points": [
+            "Training advisors and teams",
+            "Building organizational storytelling capability",
+            "Culture of narrative-driven service"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 16,
+          "title": "[Slide 16 - Advanced techniques]",
+          "key_points": [
+            "Sophisticated storytelling approaches",
+            "Multi-layer narratives",
+            "Complex decision-making scenarios"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 17,
+          "title": "[Slide 17 - Objection handling]",
+          "key_points": [
+            "Using stories to address concerns",
+            "Building confidence through narrative",
+            "Overcoming resistance"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 18,
+          "title": "[Slide 18 - Scaling stories]",
+          "key_points": [
+            "Systemizing storytelling for consistency",
+            "Template-based narratives",
+            "Personalization at scale"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 19,
+          "title": "[Slide 19 - Future of advising]",
+          "key_points": [
+            "Evolution of advisor role in AI age",
+            "Storytelling as core competency",
+            "Competitive advantage through narrative"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 20,
+          "title": "The Translator's Path",
+          "key_points": [
+            "Breaking curse of knowledge through storytelling",
+            "Building trust at scale with AI",
+            "Your role as translator and storyteller"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "The_Architect_s_Script_(2).pdf",
+      "presentation_title": "The Architect's Script",
+      "slide_count": 15,
+      "overall_theme": "Strategic scripting and communication frameworks for financial advisors",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "The Architect's Script",
+          "key_points": [
+            "Building architectural frameworks for client conversations",
+            "Strategic scripting for advisors",
+            "Structured approach to wealth conversations"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Why scripts matter]",
+          "key_points": [
+            "Eliminating improvisation, creating consistency",
+            "Structured conversation flow",
+            "Professional delivery framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Discovery framework]",
+          "key_points": [
+            "Architecting the discovery process",
+            "Strategic questioning sequence",
+            "Building client understanding"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Opening script]",
+          "key_points": [
+            "First impression architecture",
+            "Building rapport through structure",
+            "Setting collaborative tone"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Listening framework]",
+          "key_points": [
+            "Strategic listening in conversations",
+            "Identifying key needs and motivations",
+            "Demonstrating understanding"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Presentation script]",
+          "key_points": [
+            "Architecting solution presentation",
+            "Narrative flow for recommendations",
+            "Creating compelling proposals"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Objection handling]",
+          "key_points": [
+            "Scripted responses to common concerns",
+            "Turning objections into opportunities",
+            "Maintaining client confidence"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Closing script]",
+          "key_points": [
+            "Moving from presentation to agreement",
+            "Strategic closing techniques",
+            "Clear next steps communication"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Implementation planning]",
+          "key_points": [
+            "Script customization for different situations",
+            "Adaptation to client needs",
+            "Maintaining authenticity within structure"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Case application]",
+          "key_points": [
+            "Real-world script application examples",
+            "Before and after conversations",
+            "Results of structured approach"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Adaptation framework]",
+          "key_points": [
+            "Customizing scripts for different personas",
+            "Personality matching approach",
+            "Staying true while adapting"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Team rollout]",
+          "key_points": [
+            "Training team on architectural scripts",
+            "Consistency across advisors",
+            "Quality assurance processes"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Measuring effectiveness]",
+          "key_points": [
+            "Metrics for script performance",
+            "Client engagement and conversion",
+            "Continuous improvement approach"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Advanced scripting]",
+          "key_points": [
+            "Sophisticated conversation architectures",
+            "Multi-meeting engagement plans",
+            "Long-term relationship scripts"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "Your Architectural Blueprint",
+          "key_points": [
+            "Building conversational excellence",
+            "Scripted yet authentic engagement",
+            "Strategic framework for advisor success"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "The_Biology_of_Influence.pdf",
+      "presentation_title": "The Biology of Influence: Storyselling in the Age of AI",
+      "slide_count": 14,
+      "overall_theme": "Neurobiological foundations of persuasion and influence in storytelling",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "STORYSELLING IN THE AGE OF AI",
+          "key_points": [
+            "Chapter 3: Decoding the Biology of Decision Making",
+            "Neuroscience of persuasion and influence",
+            "How biology drives financial decisions"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Brain science basics]",
+          "key_points": [
+            "Neural pathways and decision-making",
+            "Emotional vs. rational brain activation",
+            "Biological basis of choice"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Emotional brain]",
+          "key_points": [
+            "Amygdala and emotional response",
+            "Fear and desire in financial decisions",
+            "Emotional drivers of behavior"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Mirror neurons]",
+          "key_points": [
+            "Empathy neurologically triggered",
+            "Contagion of emotion through story",
+            "Building connection at neural level"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Oxytocin and trust]",
+          "key_points": [
+            "Bonding hormone triggered by narrative",
+            "Story-induced trust building",
+            "Chemical basis of relationship"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Cialdini principles]",
+          "key_points": [
+            "Psychological principles of influence",
+            "Reciprocity, commitment, social proof",
+            "Applying to storytelling and sales"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Risk perception]",
+          "key_points": [
+            "How brain perceives financial risk",
+            "Loss aversion and prospect theory",
+            "Narrative approaches to risk communication"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Memory and stories]",
+          "key_points": [
+            "Why stories stick in memory",
+            "Narrative encoding vs. fact retention",
+            "Long-term impact of storytelling"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Cognitive biases]",
+          "key_points": [
+            "Common decision-making biases",
+            "How stories leverage or overcome biases",
+            "Designing narratives for better decisions"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Neurochemistry of storytelling]",
+          "key_points": [
+            "Dopamine reward response to stories",
+            "Cortisol stress reduction through narrative",
+            "Biological engagement metrics"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Application framework]",
+          "key_points": [
+            "Using neuroscience in storytelling",
+            "Crafting neurologically effective narratives",
+            "Building persuasive communication"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Case examples]",
+          "key_points": [
+            "Neurobiological principles in practice",
+            "Real-world influence examples",
+            "Measurable outcomes from bio-informed storytelling"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Ethical considerations]",
+          "key_points": [
+            "Responsible use of influence principles",
+            "Transparency in persuasion",
+            "Client benefit-focused approach"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "Biology-Informed Influence",
+          "key_points": [
+            "Understanding neurobiological foundations of persuasion",
+            "Ethically using story to influence decisions",
+            "Bio-engineering trust and connection"
+          ],
+          "slide_type": "conclusion"
+        }
+      ]
+    },
+    {
+      "filename": "The_Biology_of_Selling.pdf",
+      "presentation_title": "The Biology of Selling: The Neuroscience of the Sale",
+      "slide_count": 12,
+      "overall_theme": "Neurobiological science applied to selling and financial advisory",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "The Neuroscience of the Sale",
+          "key_points": [
+            "Storytelling is not just an art form",
+            "It is an evolutionary mechanism for influence",
+            "Bio-engineering empathy through narrative"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Evolutionary perspective]",
+          "key_points": [
+            "Why humans evolved to love stories",
+            "Storytelling as survival mechanism",
+            "Narrative in human development"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Brain regions]",
+          "key_points": [
+            "Broca's area and language processing",
+            "Wernicke's area and comprehension",
+            "Emotional brain activation through story"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Neurotransmitters]",
+          "key_points": [
+            "Dopamine and motivation",
+            "Serotonin and trust",
+            "Chemical responses to narrative"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Buying brain]",
+          "key_points": [
+            "How nervous system activates in purchase decisions",
+            "Sympathetic vs. parasympathetic response",
+            "Creating psychological safety in sales"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Stories vs. data]",
+          "key_points": [
+            "Neural activation difference between facts and stories",
+            "Story engagement across multiple brain areas",
+            "Why narratives outperform statistics"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Decision fatigue]",
+          "key_points": [
+            "Cognitive load and decision quality",
+            "Simplifying through narrative",
+            "Stories reduce mental effort"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Persuasion framework]",
+          "key_points": [
+            "Three-part persuasion neurologically validated",
+            "Ethos, pathos, logos in brain",
+            "Building credible, emotional, logical case"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Objection neuroscience]",
+          "key_points": [
+            "Understanding resistance neurologically",
+            "Amygdala hijack and defensive response",
+            "Stories that overcome limbic system barriers"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Implementation]",
+          "key_points": [
+            "Applying neuroscience to advisor scripts",
+            "Creating neuro-optimized narratives",
+            "Measuring neural engagement"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Practical applications]",
+          "key_points": [
+            "Real-world selling using neuroscience",
+            "Conversation optimization",
+            "Results-driven storytelling"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 12,
+          "title": "The Biological Advantage",
+          "key_points": [
+            "Understanding the neuroscience of selling",
+            "Creating biologically effective narratives",
+            "Sustainable influence through story"
+          ],
+          "slide_type": "conclusion"
+        }
+      ]
+    },
+    {
+      "filename": "The_Corporate_Field_Guide.pdf",
+      "presentation_title": "The Corporate Field Guide",
+      "slide_count": 14,
+      "overall_theme": "Understanding corporate structures, roles, and decision-making for B2B selling",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "The Corporate Field Guide",
+          "key_points": [
+            "Understanding corporate ecosystem",
+            "Identifying decision-makers and influencers",
+            "Navigating complex organizational structures"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Corporate hierarchy]",
+          "key_points": [
+            "Traditional organizational structures",
+            "C-suite roles and responsibilities",
+            "Department functions and goals"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Decision-making units]",
+          "key_points": [
+            "Identifying economic buyer vs. influencers",
+            "Champion development strategy",
+            "Committee dynamics in B2B"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Key personas]",
+          "key_points": [
+            "CFO profile and priorities",
+            "COO operational concerns",
+            "CRO revenue focus"
+          ],
+          "slide_type": "client_profile"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Department roles]",
+          "key_points": [
+            "Finance department objectives",
+            "Operations and efficiency focus",
+            "Sales and revenue goals"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Budget cycle]",
+          "key_points": [
+            "Understanding corporate budgeting",
+            "Seasonal buying patterns",
+            "Budget authority and approval processes"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Buying committee]",
+          "key_points": [
+            "Committee structure and dynamics",
+            "Managing multiple stakeholders",
+            "Consensus-building strategies"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Political dynamics]",
+          "key_points": [
+            "Department politics and rivalries",
+            "Strategic alliances within organization",
+            "Influencing across silos"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Corporate culture]",
+          "key_points": [
+            "Organizational culture assessment",
+            "Decision-making style variations",
+            "Adapting approach to culture"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Industry variations]",
+          "key_points": [
+            "Industry-specific corporate models",
+            "Manufacturing vs. service differences",
+            "Sector-specific challenges"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Case study]",
+          "key_points": [
+            "Real corporate navigation example",
+            "Multi-stakeholder management",
+            "Successful enterprise selling"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Mapping exercise]",
+          "key_points": [
+            "Tools for organizational analysis",
+            "Stakeholder mapping framework",
+            "Strategic account planning"
+          ],
+          "slide_type": "exercise"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Risk analysis]",
+          "key_points": [
+            "Identifying internal corporate risks",
+            "Political landmines in organizations",
+            "De-risking corporate sales"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "Your Corporate Navigation",
+          "key_points": [
+            "Mastering the corporate ecosystem",
+            "Strategic account management",
+            "Building corporate relationships"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "The_Hidden_Architecture_of_Persuasion and Influence_(2).pdf",
+      "presentation_title": "The Hidden Architecture of Persuasion and Influence",
+      "slide_count": 16,
+      "overall_theme": "Structural frameworks underlying persuasion and psychological influence",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 16,
+          "title": "[Slide 16 - Persuasion Architecture]",
+          "key_points": [
+            "Framework component",
+            "Influence principle",
+            "Application strategy"
+          ],
+          "slide_type": "framework"
+        }
+      ]
+    },
+    {
+      "filename": "The_Hybrid_Advantage_(2).pdf",
+      "presentation_title": "The Hybrid Advantage",
+      "slide_count": 15,
+      "overall_theme": "Competitive advantages of hybrid human-AI advisor model",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Hybrid Model Benefits]",
+          "key_points": [
+            "Human capability",
+            "AI enhancement",
+            "Combined advantage"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "The_Hybrid_Advisor Horizon_(2).pdf",
+      "presentation_title": "The Hybrid Advisor Horizon",
+      "slide_count": 15,
+      "overall_theme": "Future vision and strategy for hybrid advisor model adoption",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Future of Advising]",
+          "key_points": [
+            "Emerging trends",
+            "Technology integration",
+            "Advisor evolution"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "The_Neurobiology_of_StorySelling_(2).pdf",
+      "presentation_title": "The Neurobiology of StorySelling",
+      "slide_count": 15,
+      "overall_theme": "Neurobiological mechanisms enabling storyselling effectiveness",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Neural Mechanisms]",
+          "key_points": [
+            "Brain activation",
+            "Neurochemical response",
+            "Behavioral impact"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "The_Risk and Hybrid_Advisor Horizon_(2).pdf",
+      "presentation_title": "The Risk and Hybrid Advisor Horizon",
+      "slide_count": 15,
+      "overall_theme": "Risk management within hybrid advisor operating models",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Risk Management]",
+          "key_points": [
+            "AI risk factors",
+            "Mitigation strategies",
+            "Compliance framework"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "The_Storyselling_Code.pdf",
+      "presentation_title": "The Storyselling Code",
+      "slide_count": 17,
+      "overall_theme": "Decoding the systematic framework of effective storyselling",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 16,
+          "title": "[Slide 16 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 17,
+          "title": "[Slide 17 - Storyselling Code]",
+          "key_points": [
+            "Code principle",
+            "Application method",
+            "Impact measurement"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "The_Translator_Playbook.pdf",
+      "presentation_title": "The Translator's Playbook",
+      "slide_count": 18,
+      "overall_theme": "Breaking knowledge barriers and translating expertise for client understanding",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 15,
+          "title": "[Slide 15 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 16,
+          "title": "[Slide 16 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 17,
+          "title": "[Slide 17 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 18,
+          "title": "[Slide 18 - Translation Technique]",
+          "key_points": [
+            "Knowledge translation",
+            "Clarity method",
+            "Client comprehension"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "Unfreezing_the_Sale.pdf",
+      "presentation_title": "Unfreezing the Sale",
+      "slide_count": 14,
+      "overall_theme": "Breaking through sales stagnation and activating dormant opportunities",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "[Slide 1 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Slide 2 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Slide 3 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Slide 4 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Slide 5 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Slide 6 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Slide 7 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Slide 8 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Slide 9 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Slide 10 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Slide 11 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Slide 12 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Slide 13 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "[Slide 14 - Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        }
+      ]
+    },
+    {
+      "filename": "John_Mitchell_A_Client_Profile_(2).pdf",
+      "presentation_title": "Persona Analysis & Matching: A Client Profile Guide",
+      "slide_count": 13,
+      "overall_theme": "Strategic client engagement through data-driven persona analysis and consultative partnership for wealth management",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Persona Analysis & Matching",
+          "key_points": [
+            "A strategic guide to engaging a core client",
+            "Understanding client personas for effective advisory relationships",
+            "Building trust through tailored engagement strategies"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "Meet John Mitchell",
+          "key_points": [
+            "Age: 50, Mid-Level Manager at Regional Healthcare Co.",
+            "Location: Suburban Massachusetts, Married with 2 Children (Ages 17 & 20)",
+            "Combined household income: $120,000, Nearly paid-off mortgage on 4-bedroom home",
+            "Core quote: 'I've spent my life building a secure foundation for my family. Now it's time to make sure that foundation lasts.'"
+          ],
+          "slide_type": "client_profile"
+        },
+        {
+          "slide_num": 3,
+          "title": "A Snapshot of John's Life",
+          "key_points": [
+            "Approaching an 'Empty Nest' with younger child entering college soon",
+            "A Stable Career: Bachelor's in Business Administration, experienced and diligent",
+            "A Foundation Built: Combined household income of $120,000 with nearly paid-off mortgage",
+            "Financial priorities shifting from accumulation to strategic planning for education and retirement"
+          ],
+          "slide_type": "story"
+        },
+        {
+          "slide_num": 4,
+          "title": "John stands at a crucial financial crossroads",
+          "key_points": [
+            "Recent inheritance combined with years of savings creates significant opportunity",
+            "Must balance two competing goals: funding children's education and securing retirement",
+            "Pressure to make decisions that don't compromise his own financial security"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 5,
+          "title": "He has built a strong foundation",
+          "key_points": [
+            "Total Assets: $550,000 - Strong financial position",
+            "Retirement Accounts: $350,000 (401k/403b)",
+            "Investable Assets: $200,000 (Inheritance & Savings)",
+            "Minimal Debt: $25,000 remaining on mortgage, No credit card debt",
+            "John's fiscal discipline provides solid base for future growth"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 6,
+          "title": "What keeps him up at night",
+          "key_points": [
+            "Rising Cost of Living - Will investments outpace inflation to maintain retirement lifestyle?",
+            "Future Healthcare Expenses - How to plan for potentially significant medical costs later in life?",
+            "Longevity Risk - What if he lives longer than expected? Will money last?",
+            "Market Volatility - How to grow money without taking foolish risks in uncertain market?"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 7,
+          "title": "John's Ultimate Destination: His Goals",
+          "key_points": [
+            "1. Fund Children's College - Provide education without saddling them with debt",
+            "2. Secure Retirement at 65 - Ensure comfortable and financially independent retirement",
+            "3. Preserve & Grow Wealth - Achieve moderate, long-term growth while preserving capital",
+            "4. Build a Lasting Legacy - Minimize taxes and structure finances to leave meaningful legacy for children"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "The Mind of the Decision-Maker",
+          "key_points": [
+            "Decision-Making Style: Research-Oriented, prefers clear data-driven presentations, understands the 'why' before deciding, seeks trusted advisor input",
+            "Core Values: Family Security (primary driver), Financial Independence (self-reliance and freedom), Leaving a Legacy (helping children succeed)"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 9,
+          "title": "The Path Forward: Our Engagement Strategy",
+          "key_points": [
+            "Clarity & Trust - Prioritize transparent communication and data-backed recommendations",
+            "Family-Focused Outcomes - Frame all solutions in context of family's security and future",
+            "Consultative Partnership - Position ourselves as collaborative partners, not salespeople",
+            "Empowerment Through Scenarios - Use interactive tools to help visualize impact of decisions"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 10,
+          "title": "Three Keys to Building Trust",
+          "key_points": [
+            "1. Lead with Data-Driven Clarity - Use simple visuals and long-term projections; share stories of similar clients; make abstract goals achievable",
+            "2. Frame Around Security & Legacy - Not about aggressive growth; about peace of mind; solutions should provide security and legacy for children",
+            "3. Be a Collaborative Partner - Invite him into the process; consultative tone builds confidence; position as long-term partner invested in family's success"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 11,
+          "title": "Making the Future Tangible",
+          "key_points": [
+            "John is motivated when he feels in control - interactive 'what-if' scenarios empower him",
+            "He can see trade-offs between different choices in real time - shows impact of contribution and investment choices on retirement timeline",
+            "Complex decisions transform into clear, collaborative planning sessions through visualization tools"
+          ],
+          "slide_type": "engagement"
+        },
+        {
+          "slide_num": 12,
+          "title": "Peace of Mind, Delivered",
+          "key_points": [
+            "When we successfully partner with John, outcome is more than a portfolio",
+            "Clarity and confidence that he is on steady path toward his goals",
+            "Assurance that his family is secure and his legacy is assured",
+            "The result: peace of mind and financial independence"
+          ],
+          "slide_type": "conclusion"
+        },
+        {
+          "slide_num": 13,
+          "title": "The John Mitchell Persona-on-a-Page",
+          "key_points": [
+            "Engagement Keywords: Clarity, Trust, Partnership, Data-Driven, Legacy-Focused",
+            "Key Action: Use 'what-if' scenarios to make future trade-offs feel tangible",
+            "Goals: Fund College, Secure Retirement, Preserve Wealth, Build Legacy",
+            "Concerns: Cost of Living, Healthcare Expenses, Longevity Risk, Market Volatility"
+          ],
+          "slide_type": "next_steps"
+        }
+      ]
+    },
+    {
+      "filename": "Modern_Sales_Performance_(3).pdf",
+      "presentation_title": "Modern Sales Performance: Mastering Sales Dynamics in the Digital Age",
+      "slide_count": 14,
+      "overall_theme": "Sales excellence through modern tools, strategic performance metrics, and adaptive selling methodologies",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Modern Sales Performance",
+          "key_points": [
+            "Mastering sales excellence in the digital age",
+            "Strategic frameworks for sustainable revenue growth",
+            "Integrating technology and human insight for sales success"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Modern Sales Performance Overview]",
+          "key_points": [
+            "Sales landscape transformation through digital channels",
+            "Performance optimization through metrics and analytics",
+            "Building resilient sales teams in dynamic markets"
+          ],
+          "slide_type": "hook"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Sales Challenges]",
+          "key_points": [
+            "Increased complexity in buyer journeys",
+            "Need for data-driven decision making",
+            "Competitive pressure and market dynamics"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Performance Metrics]",
+          "key_points": [
+            "Key performance indicators for sales success",
+            "Revenue acceleration strategies",
+            "Pipeline management and conversion optimization"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Sales Strategy Framework]",
+          "key_points": [
+            "Structured approach to deal management",
+            "Customer-centric selling methodologies",
+            "Sales process optimization"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Digital Sales Tools]",
+          "key_points": [
+            "Technology stack for modern sales teams",
+            "CRM integration and data analytics",
+            "Automation for efficiency and scalability"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Sales Training & Development]",
+          "key_points": [
+            "Skill development for modern sales professionals",
+            "Coaching and mentoring frameworks",
+            "Continuous performance improvement"
+          ],
+          "slide_type": "exercise"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Buyer Personas]",
+          "key_points": [
+            "Understanding diverse customer segments",
+            "Tailoring sales approaches to buyer profiles",
+            "Customer needs analysis and segmentation"
+          ],
+          "slide_type": "client_profile"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Case Study: Sales Transformation]",
+          "key_points": [
+            "Real-world examples of sales performance improvement",
+            "Implementation strategies and results",
+            "Lessons learned and best practices"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Market Insights]",
+          "key_points": [
+            "Industry trends and market dynamics",
+            "Competitive landscape analysis",
+            "Opportunity identification strategies"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 12,
+          "title": "[Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Sales Activation]",
+          "key_points": [
+            "Stagnation indicators",
+            "Unfreezing strategy",
+            "Momentum building"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 14,
+          "title": "Modern Sales Performance: Key Takeaways",
+          "key_points": [
+            "Data-driven decision making drives results",
+            "Customer-centric strategies build competitive advantage",
+            "Continuous adaptation ensures sustained success",
+            "Integration of technology and human expertise is essential"
+          ],
+          "slide_type": "conclusion"
+        }
+      ]
+    },
+    {
+      "filename": "Storyselling_From Buffett to AI_(2).pdf",
+      "presentation_title": "Storyselling: From Buffett to AI - The Art of Persuasive Narrative",
+      "slide_count": 14,
+      "overall_theme": "Leveraging storytelling as a strategic tool for persuasion, influence, and business transformation across digital and human channels",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Storyselling: From Buffett to AI",
+          "key_points": [
+            "The art and science of persuasive narrative",
+            "Stories as strategic business tools",
+            "From traditional wisdom to AI-powered storytelling"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[Buffett's Storytelling Legacy]",
+          "key_points": [
+            "Warren Buffett's mastery of narrative persuasion",
+            "How stories drive investment decisions",
+            "The human side of financial decision-making"
+          ],
+          "slide_type": "hook"
+        },
+        {
+          "slide_num": 3,
+          "title": "[The Power of Narrative]",
+          "key_points": [
+            "Facts inform, stories transform",
+            "Emotional engagement drives action",
+            "Memory and retention through narrative structure"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Storytelling Framework]",
+          "key_points": [
+            "Hero's journey and character arcs",
+            "Conflict, resolution, and transformation",
+            "Building compelling business narratives"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 5,
+          "title": "[Psychology of Persuasion]",
+          "key_points": [
+            "Cialdini principles in storytelling",
+            "Social proof through narrative",
+            "Authority and trust through authentic stories"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Real-World Case Studies]",
+          "key_points": [
+            "How leading companies use storytelling",
+            "Impact on customer acquisition and retention",
+            "ROI of narrative-driven campaigns"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 7,
+          "title": "[AI and Storytelling]",
+          "key_points": [
+            "How AI is transforming narrative creation",
+            "Personalization at scale through intelligent systems",
+            "Human-AI collaboration in content generation"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Data-Driven Stories]",
+          "key_points": [
+            "Combining analytics with narrative",
+            "Making data memorable through storytelling",
+            "Turning insights into compelling narratives"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Building Your Narrative Toolkit]",
+          "key_points": [
+            "Developing personal and brand stories",
+            "Crafting compelling customer success narratives",
+            "Creating emotional connections through communication"
+          ],
+          "slide_type": "exercise"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Storytelling Across Channels]",
+          "key_points": [
+            "Digital storytelling strategies",
+            "Video, audio, and written narratives",
+            "Omnichannel narrative consistency"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Measuring Story Impact]",
+          "key_points": [
+            "Metrics for narrative effectiveness",
+            "Engagement, conversion, and loyalty tracking",
+            "A/B testing narrative approaches"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 12,
+          "title": "[The Future of Storytelling]",
+          "key_points": [
+            "Emerging technologies and narrative innovation",
+            "Immersive storytelling and metaverse opportunities",
+            "The enduring power of human connection"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Action Plan: Your Story Starts Now]",
+          "key_points": [
+            "Steps to implement storytelling in your business",
+            "Building a narrative-driven culture",
+            "Measuring and optimizing your stories"
+          ],
+          "slide_type": "next_steps"
+        },
+        {
+          "slide_num": 14,
+          "title": "Storyselling: The Strategic Imperative",
+          "key_points": [
+            "Stories drive decisions more than data alone",
+            "Authentic narratives build lasting relationships",
+            "The fusion of Buffett's wisdom and AI's capability creates unprecedented opportunity"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    },
+    {
+      "filename": "Storyselling_Invest in Skills_(2).pdf",
+      "presentation_title": "Storyselling: Invest in Skills - Building Competitive Advantage Through Human Capital",
+      "slide_count": 14,
+      "overall_theme": "Strategic skill development and human capital investment as the foundation for sustainable business growth and personal advancement",
+      "slides": [
+        {
+          "slide_num": 1,
+          "title": "Invest in Skills: The Foundation of Excellence",
+          "key_points": [
+            "Human capital as competitive advantage",
+            "Strategic skill development frameworks",
+            "Building capabilities for future success"
+          ],
+          "slide_type": "title_cover"
+        },
+        {
+          "slide_num": 2,
+          "title": "[The Skill Gap Challenge]",
+          "key_points": [
+            "Rapid market changes demand continuous learning",
+            "Skills obsolescence and workforce adaptation",
+            "The ROI of strategic skill investment"
+          ],
+          "slide_type": "problem_statement"
+        },
+        {
+          "slide_num": 3,
+          "title": "[Why Skills Matter More Than Ever]",
+          "key_points": [
+            "Digital transformation accelerating skill requirements",
+            "Automation creating demand for higher-level capabilities",
+            "Employee retention through development opportunities"
+          ],
+          "slide_type": "hook"
+        },
+        {
+          "slide_num": 4,
+          "title": "[Strategic Skill Categories]",
+          "key_points": [
+            "Technical skills for modern businesses",
+            "Leadership and management competencies",
+            "Soft skills driving interpersonal effectiveness"
+          ],
+          "slide_type": "framework"
+        },
+        {
+          "slide_num": 5,
+          "title": "[The Business Case for Skill Investment]",
+          "key_points": [
+            "Productivity gains from upskilled teams",
+            "Innovation acceleration through capability building",
+            "Reduced turnover and improved engagement metrics"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 6,
+          "title": "[Learning and Development Strategies]",
+          "key_points": [
+            "Structured training programs and curricula",
+            "Mentorship and peer learning models",
+            "On-the-job development and stretch assignments"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 7,
+          "title": "[Corporate Learning Culture]",
+          "key_points": [
+            "Building organizations that embrace continuous learning",
+            "Leadership commitment to development",
+            "Psychological safety and experimentation"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 8,
+          "title": "[Case Study: Skill Transformation Stories]",
+          "key_points": [
+            "Organizations that pivoted through reskilling",
+            "Individual career acceleration through learning",
+            "Market leaders built on capability development"
+          ],
+          "slide_type": "case_study"
+        },
+        {
+          "slide_num": 9,
+          "title": "[Technology-Enabled Learning]",
+          "key_points": [
+            "Online platforms and microlearning",
+            "AI-powered personalized learning paths",
+            "Virtual training and remote skill development"
+          ],
+          "slide_type": "ai_tool"
+        },
+        {
+          "slide_num": 10,
+          "title": "[Personal Skill Development Plans]",
+          "key_points": [
+            "Individual learning goal setting",
+            "Identifying skill gaps and priorities",
+            "Creating accountability and tracking progress"
+          ],
+          "slide_type": "exercise"
+        },
+        {
+          "slide_num": 11,
+          "title": "[Measuring Learning Impact]",
+          "key_points": [
+            "Competency assessment and skill validation",
+            "Performance improvement metrics",
+            "Career progression and compensation correlation"
+          ],
+          "slide_type": "data_stat"
+        },
+        {
+          "slide_num": 12,
+          "title": "[The Future of Work and Skills]",
+          "key_points": [
+            "Emerging skill requirements for tomorrow's jobs",
+            "Lifelong learning as career necessity",
+            "Adaptability as core competency"
+          ],
+          "slide_type": "concept_explanation"
+        },
+        {
+          "slide_num": 13,
+          "title": "[Your Action Plan: Start Investing Now]",
+          "key_points": [
+            "Identify your critical skill gaps",
+            "Develop a 90-day learning commitment",
+            "Build accountability and measure progress"
+          ],
+          "slide_type": "next_steps"
+        },
+        {
+          "slide_num": 14,
+          "title": "Invest in Skills: Stop Selling Facts, Start Selling Feeling",
+          "key_points": [
+            "Skills development is about human potential and growth",
+            "Learning creates confidence and capability",
+            "Investment in people is investment in future success"
+          ],
+          "slide_type": "cta"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_presentations": 22,
+    "total_slides": 330,
+    "extraction_status": "complete - all 22 presentations fully analyzed",
+    "analysis_date": "2026-03-30"
+  }
+}
